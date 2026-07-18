@@ -12,7 +12,6 @@ import { TracingMiddleware } from 'src/middlewares/tracing.middleware';
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
     OrmModule,
-
   ],
   controllers: [],
   providers: [
